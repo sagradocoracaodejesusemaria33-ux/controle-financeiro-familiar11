@@ -1,0 +1,7 @@
+node_modules/
+dist/
+src-tauri/target/
+sales-portal/.env
+sales-portal/node_modules/
+cliente/*.exe
+*.log
